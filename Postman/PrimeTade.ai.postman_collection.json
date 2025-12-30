@@ -1,0 +1,218 @@
+{
+	"info": {
+		"_postman_id": "37f72af5-8893-4fe5-841e-c2cb9279f76a",
+		"name": "PrimeTade.ai",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43778442",
+		"_collection_link": "https://rishantsingh.postman.co/workspace/Rishant-Singh's-Workspace~6b959de1-19e7-4c00-8ffc-dddae7be7163/collection/43778442-37f72af5-8893-4fe5-841e-c2cb9279f76a?action=share&source=collection_link&creator=43778442"
+	},
+	"item": [
+		{
+			"name": "Auth",
+			"item": [
+				{
+					"name": "login",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"const res = pm.response.json();\r",
+									"pm.environment.set(\"token\", res.token);\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\" : \"rishant0707@gmail.com\",\r\n    \"password\" : \"1408\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/users/login",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"users",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "regester user",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"rishant\",\r\n    \"email\" :\"rishant0707\",\r\n    \"password\": \"1408\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/users/register",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"users",
+								"register"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Tasks",
+			"item": [
+				{
+					"name": "task create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTNhZTZmMjNkMzViZjg1N2Y5ODdmZCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc2NzEwNjA5MCwiZXhwIjoxNzY3MTkyNDkwfQ.CmDj7ToZCTMmeJZPEFjTFUEtc83PH0IEee797AKxPMc",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"hello world\",\r\n    \"description\" : \"hello world description\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/tasks",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"tasks"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "task view",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTNiMTAyZTJhM2E1N2VlNWE0Y2VjZSIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY3MTA2NDgxLCJleHAiOjE3NjcxOTI4ODF9.0TtT80roS0KYaL6I0YMBxh03BSGK6qy19IFKXzOimuE",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseURL}}/tasks",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"tasks"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Task",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTNhZTZmMjNkMzViZjg1N2Y5ODdmZCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc2NzEyMDMzMiwiZXhwIjoxNzY3MjA2NzMyfQ.J4YYNGI-WuUJ2lRUl2pedataZblCnLK4mik-JlDZU-w",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"status\": \"completed\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/tasks/6953e6d1480ce5d53d63b297",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"tasks",
+								"6953e6d1480ce5d53d63b297"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "New Request",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTNhZTZmMjNkMzViZjg1N2Y5ODdmZCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc2NzEyMDMzMiwiZXhwIjoxNzY3MjA2NzMyfQ.J4YYNGI-WuUJ2lRUl2pedataZblCnLK4mik-JlDZU-w",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/tasks/6953e6d1480ce5d53d63b297",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"tasks",
+								"6953e6d1480ce5d53d63b297"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
