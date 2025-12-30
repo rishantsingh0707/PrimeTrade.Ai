@@ -1,0 +1,208 @@
+/* Dashboard.css */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #50207A; /* Dark purple background */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Dashboard Layout */
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #50207A;
+    color: white;
+    width: 250px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar-title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.btn-logout {
+    background-color: #D6B9FC;
+    color: #50207A;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-logout:hover {
+    background-color: #838CE5;
+    color: white;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    background-color: #D6B9FC;
+    padding: 20px;
+    overflow-y: auto;
+    border-radius: 15px;
+}
+
+.header {
+    background-color: #838CE5;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.task-creator {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input {
+    padding: 10px;
+    border: 1px solid #50207A;
+    border-radius: 5px;
+    flex: 1;
+}
+
+.btn-add {
+    background-color: #50207A;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-add:hover {
+    background-color: #838CE5;
+}
+
+/* Task List */
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.task-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.btn-delete {
+    background-color: #D6B9FC;
+    color: #50207A;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-delete:hover {
+    background-color: #838CE5;
+    color: white;
+}
+
+.dashboard-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+.dashboard-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  padding: 40px;
+  text-align: center;
+  width: 600px; /* Wider card for dashboard */
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dashboard-title {
+  font-size: 2.5rem;
+  color: #50207A; /* Dark purple for the title */
+  margin-bottom: 10px;
+}
+
+.dashboard-subtitle {
+  font-size: 1.2rem;
+  color: #838CE5; /* Light blue for the subtitle */
+  margin-bottom: 30px;
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* Space between sections */
+}
+
+.dashboard-section {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  color: #50207A; /* Dark purple for section titles */
+  margin-bottom: 5px;
+}
+
+.section-description {
+  font-size: 1rem;
+  color: #666; /* Neutral gray for descriptions */
+  margin-bottom: 15px;
+}
+
+.dashboard-button {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #838CE5, #D6B9FC); /* Gradient with light blue and light purple */
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dashboard-button:hover {
+  background: linear-gradient(135deg, #D6B9FC, #838CE5); /* Reverse gradient on hover */
+  box-shadow: 0 5px 15px rgba(131, 140, 229, 0.3);
+  transform: scale(1.05);
+}

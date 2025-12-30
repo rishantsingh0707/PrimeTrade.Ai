@@ -1,0 +1,104 @@
+/* Register.css */
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #50207A; /* Dark purple background */
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+.register-card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  text-align: center;
+  width: 450px; /* Wider form */
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register-title {
+  font-size: 2rem;
+  color: #50207A; /* Dark purple for the title */
+  margin-bottom: 10px;
+}
+
+.register-subtitle {
+  font-size: 1rem;
+  color: #838CE5; /* Light blue for the subtitle */
+  margin-bottom: 20px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-input {
+  padding: 10px;
+  margin: 10px 0;
+  border: 2px solid #838CE5; /* Light blue border */
+  border-radius: 25px;
+  outline: none;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.register-input:focus {
+  border-color: #D6B9FC; /* Light purple focus effect */
+  box-shadow: 0 0 10px rgba(214, 185, 252, 0.5);
+}
+
+.register-button {
+  padding: 10px;
+  margin-top: 10px;
+  background: linear-gradient(135deg, #838CE5, #D6B9FC); /* Gradient with light blue and light purple */
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.register-button:hover {
+  background: linear-gradient(135deg, #D6B9FC, #838CE5); /* Reverse gradient on hover */
+  box-shadow: 0 5px 15px rgba(131, 140, 229, 0.3);
+  transform: scale(1.05);
+}
+
+.register-footer {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #838CE5; /* Light blue for footer text */
+}
+
+.register-footer a {
+  color: #D6B9FC; /* Light purple for links */
+  text-decoration: none;
+}
+
+.register-footer a:hover {
+  text-decoration: underline;
+}
