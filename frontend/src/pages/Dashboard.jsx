@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import api from "../lib/api";
 import { useAuthStore } from "../store/authStore";
+import "../css/Dashboard.css";
 
 export default function Dashboard() {
     const [tasks, setTasks] = useState([]);
@@ -43,26 +44,28 @@ export default function Dashboard() {
                     <h2>Welcome to Your Dashboard</h2>
                 </header>
 
-                <div className="task-creator">
+                <div className="task-creator card">
+                    <h3>Create a New Task</h3>
                     <input
-                        className="input"
+                        className="input input-title"
                         value={title}
                         onChange={(e) => setTitle(e.target.value)}
-                        placeholder="New Task"
+                        placeholder="Task Title"
                     />
-                    <input
-                        className="input"
+                    <textarea
+                        className="input input-description"
                         value={description}
                         onChange={(e) => setDescription(e.target.value)}
-                        placeholder="Description"
+                        placeholder="Task Description"
                     />
-                    <button className="btn btn-add" onClick={createTask}>Add</button>
+                    <button className="btn btn-add" onClick={createTask}>Add Task</button>
                 </div>
 
                 <div className="task-list">
                     {tasks.map((t) => (
-                        <div key={t._id} className="task-card">
-                            <span>{t.title}</span>
+                        <div key={t._id} className="task-card card">
+                            <h4>{t.title}</h4>
+                            <p>{t.description}</p>
                             <button className="btn btn-delete" onClick={() => deleteTask(t._id)}>Delete</button>
                         </div>
                     ))}
