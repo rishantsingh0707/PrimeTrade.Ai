@@ -1,12 +1,12 @@
 PrimeTrade.ai – Full Stack Assignment
-📌 Project Overview
+ Project Overview
 
 This project is a full-stack web application built as part of an internship assignment.
 It demonstrates secure authentication, role-based access control, CRUD operations, and a basic frontend UI connected to backend APIs.
 
 The backend is the primary focus, with a supportive frontend for demonstration.
 
-🛠️ Tech Stack
+Tech Stack
 Backend
 
 Node.js
@@ -39,7 +39,7 @@ Axios
 
 react-hot-toast (notifications)
 
-✨ Features
+ Features
 Authentication & Authorization
 
 User registration with password hashing
@@ -86,7 +86,7 @@ Environment variables
 
 Auto token handling
 
-📂 Project Structure
+Project Structure
 Backend
 backend/
 ├── src/
@@ -122,7 +122,7 @@ JWT_SECRET=your_jwt_secret
 NODE_ENV=development
 CLIENT_URL=http://localhost:5173
 
-🚀 Getting Started
+ Getting Started
 Backend Setup
 cd backend
 npm install
@@ -143,7 +143,7 @@ Frontend will run on:
 
 http://localhost:5173
 
-🔐 API Endpoints (v1)
+API Endpoints (v1)
 Auth
 
 POST /api/v1/auth/register
@@ -166,7 +166,7 @@ All protected routes require:
 
 Authorization: Bearer <JWT_TOKEN>
 
-📑 API Documentation
+API Documentation
 
 A Postman collection is provided
 
@@ -176,7 +176,7 @@ Uses environment variables for base URL and token
 
 Can be imported or shared via Postman
 
-📈 Scalability Considerations
+Scalability Considerations
 
 If this application were to scale:
 
@@ -190,19 +190,19 @@ Database Scaling: Use MongoDB replication and sharding
 
 JWT Optimization: Use refresh tokens for long-lived sessions
 
-✅ Deliverables Status
+Deliverables Status
 Requirement	Status
-Backend APIs	✅
-JWT Authentication	✅
-Role-based access	✅
-CRUD functionality	✅
-Frontend UI	✅
-API Documentation	✅
-Scalability Note	✅
-👤 Author
+Backend APIs	
+JWT Authentication	
+Role-based access	
+CRUD functionality	
+Frontend UI	
+API Documentation	
+Scalability Note	
+Author
 
 Rishant Singh
 
-📌 Notes
+ Notes
 
 This project was built to demonstrate backend fundamentals, clean architecture, and real-world authentication patterns.
